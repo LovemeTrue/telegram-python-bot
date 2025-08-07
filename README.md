@@ -1,18 +1,25 @@
-## Добро пожаловать в PrayerUnion телеграм бот.
+## Welcome to the PrayerUnion Telegram bot.
 
-Телеграм бот создан для знакомства и объединения людей в молитвенные группы.<br>
-В дальнейшем, бот будет предоставлять ссылку для перехода на телеграм канал для общения и знакомств
-пользователей.<br>
-Так же, бот будет предоставлять ссылку официальный ресурс служения.
+The Telegram bot is designed to connect and unite people into prayer groups.
 
-Описание команд:
-* `/hello_world` - команда для взаимодействия с куратором(будет удалена в процессе деплоя приложения)
-* `/registration` - запускает процесс регистрации пользователя, запрашивает его данные и заносит в БД.
-* `/help` - выводит информацию о доступных командах бота.
-* `/history` - выводит историю записанных логов(loguru) по определенной дате, например: /history 2024.09.24
-* `/churches_map` - команда является хендлером для кнопки "Карта Тела Христа"
+In the future, the bot will provide a link to a Telegram channel for users to communicate and connect.
 
-Описание кнопок:
-* `"Карта Тела Христа"` - кнопка парсит базу данных, находит имеющиеся в базе данных адреса церквей и генерирует ссылку на yandex maps, так же в
-тестовом формате работает с АРІ яндекс карт.
-* `"Пожертвовать"` - в данный момент кнопка отправляет в чат сайт партнерами служения. В будущем кнопка будет связываться с АРІ банка.# telegram-python-bot
+The bot will also provide a link to the official ministry resource.
+
+Command descriptions:
+
+* `/hello_world` - test command
+
+* `/registration` - starts the user registration process, requests their data, and enters it into the database.
+
+* `/help` - displays information about available bot commands.
+
+* `/history` - displays the history of recorded logs (loguru) for a specific date, for example: /history 2024.09.24
+
+* `/churches_map` - this command is a handler for the "Map of the Body of Christ" button
+
+Button descriptions:
+
+* `"Map of the Body of Christ"` - this button parses the database, finds existing church addresses in the database, and generates a link to Yandex Maps; it also works with the Yandex Maps API in a test format.
+
+* `"Donate"` - currently, this button sends the ministry partners' website to the chat. In the future, this button will connect to the bank API.# telegram-python-bot
